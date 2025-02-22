@@ -90,4 +90,29 @@ PUT "http://localhost:8000/social/api/authors/2/followers" \
 * `200 ok`: foreign author is added ad a follower of the author
 * `404 not found` : Follow request does not exist or failed to add follower
 
+# Delete a foreign author as a follower of the author
+
+## Endpoint: 
+**`DELETE`** `"/social/api/authors/{author_id}/followers" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "id": "{foreign_author_fqid}"
+         }'`
+## Sample Request
+```
+DELETE "http://localhost:8000/social/api/authors/3/followers" \
+     -H "Content-Type: application/json" \
+     -d '{
+           "id": "http://localhost:8000/social/api/authors/4"
+         }'
+``` 
+## Sample Response
+```
+{"message":"Follower removed successfully"}
+```
+### Response codes
+* `200 ok`: foreign author is removed as the follower of the author
+* `404 not found` : Follower not found
+
+
 
