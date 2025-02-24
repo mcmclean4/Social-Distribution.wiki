@@ -185,6 +185,10 @@ DELETE /api/posts/<int:internal_id>/
 
 ## Endpoint: 
 **`GET`** `social/api/authors/{AUTHOR_SERIAL}/posts/{POST_SERIAL}/image`
+
+Retrieves public post using the Author's serial and the Author's Post's serial
+Decoded Image Posts as an image converted to binary
+
 ## Sample Request
 ```
 GET "http://0.0.0.0:8000/social/api/authors/1/posts/{POST_SERIAL}/1"
@@ -201,14 +205,13 @@ GET "http://0.0.0.0:8000/social/api/authors/1/posts/{POST_SERIAL}/1"
 * `200 ok`: Successfully retrieve the Image Post
 * `404 not found` : The Image Post does not exist or the Image is an invalid URL
 
-# Retrieves public post using the Author's serial and the Author's Post's serial
-# Decoded Image Posts as an image converted to binary
-
-
-
 
 ## Endpoint: 
 **`GET`** `social/api/posts/{POST_FQID}/image`
+
+Retrieves public post using the Author's serial and the Author's Post's serial
+Decoded Image Posts as an image converted to binary
+
 ## Sample Request
 ```
 GET "http://0.0.0.0:8000/api/posts/http%3A%2F%2Fnodebbbb%2Fapi%2Fauthors%2F222%2Fposts%2F249/image"
@@ -225,6 +228,4 @@ GET "http://0.0.0.0:8000/api/posts/http%3A%2F%2Fnodebbbb%2Fapi%2Fauthors%2F222%2
 * `200 ok`: Successfully retrieve the Image Post
 * `404 not found` : The Image Post does not exist or the Image is an invalid URL
 
-# Retrieves public post using the Author's serial and the Author's Post's serial
-# Decoded Image Posts as an image converted to binary
 
