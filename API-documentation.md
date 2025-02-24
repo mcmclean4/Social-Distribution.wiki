@@ -9,3 +9,18 @@ This is the API documentation for the Social distribution
 # Inbox API
 * [Get all items sent to users Inbox](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Inbox-API-documentation#get-the-inbox-of-the-author): **`GET`**`social/api/authors/{author_id}/inbox`
 * [Send a like, comment, post or follow request to author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Inbox-API-documentation#post-to-the-inbox-of-the-author): **`POST`**`social/api/authors/{author_id}/inbox`
+
+This is the API documentation for the Social distribution
+
+# Posts API
+
+* [Retrieve all posts](#retrieve-all-posts): **`GET`** `api/posts/`  
+* [Create a new post](#create-new-post): **`POST`** `api/posts/`  
+* [Retrieve a post by ID](#retrieve-post-by-id): **`GET`** `api/posts/{id}/`  
+* [Retrieve all posts by a specific author](#retrieve-author-posts): **`GET`** `api/authors/{id}/posts/`  
+* [Retrieve a specific post by an author](#retrieve-author-specific-post): **`GET`** `api/authors/{author_id}/posts/{internal_id}/`  
+* [Update a post by author](#update-post-by-author): **`PUT`** `api/authors/{id}/posts/{internal_id}/update/`  
+* [Delete a post by author](#delete-post-by-author): **`DELETE`** `api/authors/{id}/posts/{internal_id}/delete/`
+
+
+
