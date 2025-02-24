@@ -36,78 +36,32 @@ Vary: Accept
 ### Response codes
 * `200 ok`: Found all authors
 
-# Get particular author that user is following
+# Get data of an author
 
 ## Endpoint: 
-**`GET`** `social/api/authors/{author_id}/followers/{foreign_author_fqid}`
+**`GET`** `social/api/authors/{author_id}`
 ## Sample Request
 ```
-GET "http://0.0.0.0:8000/social/api/authors/4/followers/http%3A%2F%2Flocalhost%3A8000%2Fsocial%2Fapi%2Fauthors%2F3"
+GET "http://0.0.0.0:8000/social/api/authors/2"
 ``` 
 ## Sample Response
 ```
+HTTP 200 OK
+Allow: OPTIONS, GET
+Content-Type: application/json
+Vary: Accept
+
 {
     "type": "author",
-    "id": "http://localhost:8000/social/api/authors/3",
-    "host": null,
-    "displayName": "user2",
-    "page": null,
+    "id": "http://localhost:8000/social/api/authors/2",
+    "displayName": "new_username",
     "github": null,
-    "profileImage": null
+    "profileImage": "images/3d277b04a0caf2eab91ec9730b1c6806_QVW5Vu1.png",
+    "page": null,
+    "isAdmin": false
 }
 ```
 ### Response codes
 * `200 ok`: foreign author is the follower of the author
 * `404 not found`: Foreign author is not the follower of the author
-
-# Add a foreign author as a follower of the author
-#### The request to follow should be in the inbox of an author
-
-## Endpoint: 
-**`PUT`** `"/social/api/authors/{author_id}/followers" \
-     -H "Content-Type: application/json" \
-     -d '{
-           "id": "{foreign_author_fqid}"
-         }'`
-## Sample Request
-```
-PUT "http://localhost:8000/social/api/authors/2/followers" \
-     -H "Content-Type: application/json" \
-     -d '{
-           "id": "http://localhost:8000/social/api/authors/6"
-         }'
-``` 
-## Sample Response
-```
-{"message":"Follow request approved"}
-```
-### Response codes
-* `200 ok`: foreign author is added ad a follower of the author
-* `404 not found` : Follow request does not exist or failed to add follower
-
-# Delete a foreign author as a follower of the author
-
-## Endpoint: 
-**`DELETE`** `"/social/api/authors/{author_id}/followers" \
-     -H "Content-Type: application/json" \
-     -d '{
-           "id": "{foreign_author_fqid}"
-         }'`
-## Sample Request
-```
-DELETE "http://localhost:8000/social/api/authors/3/followers" \
-     -H "Content-Type: application/json" \
-     -d '{
-           "id": "http://localhost:8000/social/api/authors/4"
-         }'
-``` 
-## Sample Response
-```
-{"message":"Follower removed successfully"}
-```
-### Response codes
-* `200 ok`: foreign author is removed as the follower of the author
-* `404 not found` : Follower not found
-
-
 
