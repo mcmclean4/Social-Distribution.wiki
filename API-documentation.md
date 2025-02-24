@@ -10,8 +10,6 @@ This is the API documentation for the Social distribution
 * [Get all items sent to users Inbox](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Inbox-API-documentation#get-the-inbox-of-the-author): **`GET`**`social/api/authors/{author_id}/inbox`
 * [Send a like, comment, post or follow request to author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Inbox-API-documentation#post-to-the-inbox-of-the-author): **`POST`**`social/api/authors/{author_id}/inbox`
 
-This is the API documentation for the Social distribution
-
 # Posts API
 
 * [Retrieve all posts](#retrieve-all-posts): **`GET`** `api/posts/`  
