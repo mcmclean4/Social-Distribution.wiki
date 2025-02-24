@@ -186,8 +186,7 @@ DELETE /api/posts/<int:internal_id>/
 ## Endpoint: 
 **`GET`** `social/api/authors/{AUTHOR_SERIAL}/posts/{POST_SERIAL}/image`
 
-Retrieves public post using the Author's serial and the Author's Post's serial
-Decoded Image Posts as an image converted to binary
+Retrieves a public Post using the Author's serial and the Post's serial, and decodes the image by converting it to binary.
 
 ## Sample Request
 ```
@@ -209,8 +208,7 @@ GET "http://0.0.0.0:8000/social/api/authors/1/posts/{POST_SERIAL}/1"
 ## Endpoint: 
 **`GET`** `social/api/posts/{POST_FQID}/image`
 
-Retrieves public post using the Author's serial and the Author's Post's serial
-Decoded Image Posts as an image converted to binary
+Retrieves a public Post using the Author's serial and the Post's serial, and decodes the image by converting it to binary.
 
 ## Sample Request
 ```
