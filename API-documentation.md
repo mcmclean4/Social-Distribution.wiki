@@ -19,7 +19,7 @@ This is the API documentation for the Social distribution
 
 * [Retrieve all posts](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Post-API#1-list-and-create-posts): **`GET`** `api/posts/`  
 * [Create a new post](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Post-API#1-list-and-create-posts): **`POST`** `api/posts/`  
-* [[Retrieve a post by ID](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Post-API#2-retrieve-update-and-delete-a-post)](#retrieve-post-by-id): **`GET`** `api/posts/{id}/`  
+* [Retrieve a post by ID](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Post-API#2-retrieve-update-and-delete-a-post)](#retrieve-post-by-id): **`GET`** `api/posts/{id}/`  
 * [Retrieve all posts by a specific author](#retrieve-author-posts): **`GET`** `api/authors/{id}/posts/`  
 * [Retrieve a specific post by an author](#retrieve-author-specific-post): **`GET`** `api/authors/{author_id}/posts/{id}/`  
 * [Update a post by author](#update-post-by-author): **`PUT`** `api/authors/{id}/posts/{id}/update/`  
