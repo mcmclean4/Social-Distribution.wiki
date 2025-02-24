@@ -18,9 +18,9 @@ This is the API documentation for the Social distribution
 * [Create a new post](#create-new-post): **`POST`** `api/posts/`  
 * [Retrieve a post by ID](#retrieve-post-by-id): **`GET`** `api/posts/{id}/`  
 * [Retrieve all posts by a specific author](#retrieve-author-posts): **`GET`** `api/authors/{id}/posts/`  
-* [Retrieve a specific post by an author](#retrieve-author-specific-post): **`GET`** `api/authors/{author_id}/posts/{internal_id}/`  
-* [Update a post by author](#update-post-by-author): **`PUT`** `api/authors/{id}/posts/{internal_id}/update/`  
-* [Delete a post by author](#delete-post-by-author): **`DELETE`** `api/authors/{id}/posts/{internal_id}/delete/`
+* [Retrieve a specific post by an author](#retrieve-author-specific-post): **`GET`** `api/authors/{author_id}/posts/{id}/`  
+* [Update a post by author](#update-post-by-author): **`PUT`** `api/authors/{id}/posts/{id}/update/`  
+* [Delete a post by author](#delete-post-by-author): **`DELETE`** `api/authors/{id}/posts/{id}/delete/`
 
 
 
