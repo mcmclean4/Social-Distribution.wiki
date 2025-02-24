@@ -19,6 +19,8 @@ This is the API documentation for the Social distribution
 * [Retrieve a specific post by an author](#retrieve-author-specific-post): **`GET`** `api/authors/{author_id}/posts/{id}/`  
 * [Update a post by author](#update-post-by-author): **`PUT`** `api/authors/{id}/posts/{id}/update/`  
 * [Delete a post by author](#delete-post-by-author): **`DELETE`** `api/authors/{id}/posts/{id}/delete/`
+* [Retrieve image by author](#retreive-image-by-author): **`GET`** `api/authors/{AUTHOR_SERIAL}/posts/{POST_SERIAL}/image`
+* [Retrieve image by post ID](#retreive-image-by-post-ID): **`GET`** `api/posts/{POST_FQID}/image`
 
 
 
