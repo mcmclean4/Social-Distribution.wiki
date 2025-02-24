@@ -1,4 +1,9 @@
 This is the API documentation for the Social distribution
+
+# Author API
+* [Retrieve all of author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Followers-API-documentation#get-all-the-authors-the-author-is-following): **`GET`** `social/api/authors`
+* [Retrieve an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Followers-API-documentation#get-particular-author-that-user-is-following): **`GET`** `social/api/authors/{author_id}`
+
 # Followers API
 * [Retrieve all followers of an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Followers-API-documentation#get-all-the-authors-the-author-is-following): **`GET`** `social/api/authors/{author_id}/followers`
 * [Retrieve a followers of an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Followers-API-documentation#get-particular-author-that-user-is-following): **`GET`** `social/api/authors/{author_id}/followers/{authors_fqid}`
@@ -21,6 +26,8 @@ This is the API documentation for the Social distribution
 * [Delete a post by author](#delete-post-by-author): **`DELETE`** `api/authors/{id}/posts/{id}/delete/`
 * [Retrieve image by author](#retreive-image-by-author): **`GET`** `api/authors/{AUTHOR_SERIAL}/posts/{POST_SERIAL}/image`
 * [Retrieve image by post ID](#retreive-image-by-post-ID): **`GET`** `api/posts/{POST_FQID}/image`
+
+
 
 
 
