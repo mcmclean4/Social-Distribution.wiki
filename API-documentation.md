@@ -2,7 +2,7 @@ This is the API documentation for the Social distribution
 
 # Author API
 * [Retrieve all of author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Author-API#get-all-of-the-authors): **`GET`** `social/api/authors`
-* [Retrieve an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Followers-API-documentation#get-particular-author-that-user-is-following): **`GET`** `social/api/authors/{author_id}`
+* [Retrieve an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Author-API#get-data-of-an-author): **`GET`** `social/api/authors/{author_id}`
 
 # Followers API
 * [Retrieve all followers of an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Followers-API-documentation#get-all-the-authors-the-author-is-following): **`GET`** `social/api/authors/{author_id}/followers`
