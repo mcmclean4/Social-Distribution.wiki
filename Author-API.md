@@ -7,39 +7,34 @@ GET "http://0.0.0.0:8000/social/api/authors"
 ``` 
 ## Sample Response
 ```
-{
-    "type": "followers",
-    "items": [
-        {
-            "id": "http://localhost:8000/social/api/authors/5",
-            "type": "author",
-            "displayName": "user4",
-            "github": null,
-            "profileImage": null,
-            "host": "http://localhost:8000/social/api/"
-        },
-        {
-            "id": "http://localhost:8000/social/api/authors/2",
-            "type": "author",
-            "displayName": "user1",
-            "github": null,
-            "profileImage": null,
-            "host": "http://localhost:8000/social/api/"
-        },
-        {
-            "id": "http://localhost:8000/social/api/authors/3",
-            "type": "author",
-            "displayName": "user2",
-            "github": null,
-            "profileImage": null,
-            "host": "http://localhost:8000/social/api/"
-        }
-    ]
-}
+HTTP 200 OK
+Allow: OPTIONS, GET
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "type": "author",
+        "id": "http://localhost:8000/social/api/authors/2",
+        "displayName": "new_username",
+        "github": null,
+        "profileImage": "images/3d277b04a0caf2eab91ec9730b1c6806_QVW5Vu1.png",
+        "page": null,
+        "isAdmin": false
+    },
+    {
+        "type": "author",
+        "id": "http://localhost:8000/social/api/authors/3",
+        "displayName": "Test_user",
+        "github": null,
+        "profileImage": "",
+        "page": null,
+        "isAdmin": false
+    }
+]
 ```
 ### Response codes
-* `200 ok`: Followers found for that author
-* `404 not found` : Author not found
+* `200 ok`: Found all authors
 
 # Get particular author that user is following
 
@@ -63,7 +58,7 @@ GET "http://0.0.0.0:8000/social/api/authors/4/followers/http%3A%2F%2Flocalhost%3
 ```
 ### Response codes
 * `200 ok`: foreign author is the follower of the author
-* `404 not found` : Foreign author is not the follower of the author
+* `404 not found`: Foreign author is not the follower of the author
 
 # Add a foreign author as a follower of the author
 #### The request to follow should be in the inbox of an author
