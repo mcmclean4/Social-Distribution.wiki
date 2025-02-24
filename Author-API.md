@@ -62,6 +62,6 @@ Vary: Accept
 }
 ```
 ### Response codes
-* `200 ok`: foreign author is the follower of the author
-* `404 not found`: Foreign author is not the follower of the author
+* `200 ok`: Author data found
+* `404 not found`: Author not found
 
