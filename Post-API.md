@@ -183,3 +183,48 @@ DELETE /api/posts/<int:internal_id>/
 - `400 Bad Request` – Invalid request payload.
 - `404 Not Found` – Post not found.
 
+## Endpoint: 
+**`GET`** `social/api/authors/{AUTHOR_SERIAL}/posts/{POST_SERIAL}/image`
+## Sample Request
+```
+GET "http://0.0.0.0:8000/social/api/authors/1/posts/{POST_SERIAL}/1"
+``` 
+## Sample Response
+```
+{
+	"Content-Type": "image/png" 
+	"Content-Disposition": "inline"; "filename"="example.png"
+	"Content-Length": 123456  
+}
+```
+### Response codes
+* `200 ok`: Successfully retrieve the Image Post
+* `404 not found` : The Image Post does not exist or the Image is an invalid URL
+
+# Retrieves public post using the Author's serial and the Author's Post's serial
+# Decoded Image Posts as an image converted to binary
+
+
+
+
+## Endpoint: 
+**`GET`** `social/api/posts/{POST_FQID}/image`
+## Sample Request
+```
+GET "http://0.0.0.0:8000/api/posts/http%3A%2F%2Fnodebbbb%2Fapi%2Fauthors%2F222%2Fposts%2F249/image"
+``` 
+## Sample Response
+```
+{
+	"Content-Type": "image/png" 
+	"Content-Disposition": "inline"; "filename"="example.png"
+	"Content-Length": 123456  
+}
+```
+### Response codes
+* `200 ok`: Successfully retrieve the Image Post
+* `404 not found` : The Image Post does not exist or the Image is an invalid URL
+
+# Retrieves public post using the Author's serial and the Author's Post's serial
+# Decoded Image Posts as an image converted to binary
+
