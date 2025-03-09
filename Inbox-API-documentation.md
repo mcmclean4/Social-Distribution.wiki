@@ -66,7 +66,7 @@ GET "http://0.0.0.0:8000/social/api/authors/4/inbox"
 # Post to the inbox of the author
 ## Endpoint: 
 **`POST`** `social/api/authors/{author_id}/inbox`
-## Sample Request
+## Sample Friend Request
 ```
 curl -X POST "http://0.0.0.0:8000/social/api/authors/4/inbox" \
      -H "Content-Type: application/json" \
@@ -99,6 +99,35 @@ curl -X POST "http://0.0.0.0:8000/social/api/authors/4/inbox" \
 {"message":"Follow received and stored"}
 
 ```
+
+## Sample Comment Request
+```
+     -H "Content-Type: application/json" \
+     -d '{
+         "type": "comment",
+         "id": "http://localhost:8000/social/api/authors/2/commented/101",
+         "post": "http://localhost:8000/social/api/authors/1/posts/1",
+         "comment": "This is a test comment on your post.",
+         "contentType": "text/markdown",
+         "published": "2025-03-08T23:00:00-07:00",
+         "author": {
+             "type": "author",
+             "id": "http://localhost:8000/social/api/authors/2",
+             "host": "http://localhost:8000/social/api/",
+             "displayName": "user2",
+             "github": "",
+             "profileImage": null,
+             "page": null
+         }
+     }'
+```
+## Sample Response
+```
+{"message":"comment received and stored"}
+
+```
+
+
 ### Response codes
 * `200 ok`: Message posted to authors inbox
 * `404 not found` : request failed
