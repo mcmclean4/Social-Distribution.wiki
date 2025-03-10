@@ -27,7 +27,7 @@ This is the API documentation for the Social distribution
 * [Retrieve image by author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Post-API#endpoint): **`GET`** `api/authors/{AUTHOR_SERIAL}/posts/{POST_SERIAL}/image`
 * [Retrieve image by post ID](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Post-API#endpoint-1): **`GET`** `api/posts/{POST_FQID}/image`
 
-# Commented API
+# Comments API
 * [Get all comments by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#get-all-the-comments-by-the-author): **`GET`**`social/api/authors/{author_id}/commented/`
 * [Get a particular comment by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#get-particular-comment-by-the-author): **`GET`**`social/api/authors/{author_id}/commented/{comment_uuid}`
 * [Add a comment by that author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#add-a-comment-by-that-author): **`POST`**`social/api/authors/{author_id}/commented/`
