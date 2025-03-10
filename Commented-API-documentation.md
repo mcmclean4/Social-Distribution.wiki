@@ -99,7 +99,7 @@ GET "http://localhost:8000/social/api/authors/1/commented/02ba54dd-89fa-44a0-af1
 * `200 ok`: Comment found
 * `404 not found` : Author or comment not found
 
-
+# Add a comment by that author
 ## Endpoint: 
 **`POST`** `"/social/api/authors/{author_id}/commented/" \
      -H "Content-Type: application/json" \
