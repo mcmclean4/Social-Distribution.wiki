@@ -92,3 +92,42 @@ GET "http://localhost:8000/social/api/authors/1/posts/1/comments/"
 ### Response codes
 * `200 ok`: Comments found for that post
 * `404 not found` : Comments not found
+
+# Add a comment to the post
+## Endpoint: 
+**`POST`** `social/api/authors/{author_id}/posts/{post_id}/comments/" \
+     -H "Content-Type: application/json" \
+     -d '{
+           COMMENT BODY
+         }'`
+## Sample Request
+```
+curl -X POST "http://localhost:8000/social/api/authors/1/posts/1/comments/" \
+     -H "Content-Type: application/json" \
+     -H "Authorization: Token YOUR_AUTH_TOKEN_HERE" \
+     -d '{
+         "type": "comment",
+         "author": {
+             "type": "author",
+             "id": "http://localhost:8000/social/api/authors/1",
+             "host": "http://localhost:8000/social/api/",
+             "displayName": "user1",
+             "github": "",
+             "profileImage": "/media/images/default_profile.png",
+             "page": null
+         },
+         "comment": "3",
+         "contentType": "text/markdown",
+         "post": "http://localhost:8000/social/api/authors/1/posts/1",
+         "page": "http://localhost:8000/social/posts/1/"
+     }'
+
+``` 
+## Sample Response
+```
+{"message":"Comment Added"}
+```
+### Response codes
+* `200 ok`: comment added to that post
+* `404 not found` : author or post not found
+
