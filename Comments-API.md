@@ -131,3 +131,31 @@ curl -X POST "http://localhost:8000/social/api/authors/1/posts/1/comments/" \
 * `200 ok`: comment added to that post
 * `404 not found` : author or post not found
 
+# Get the particular comment on the post by the comment fqid
+## Endpoint: 
+**`GET`** `social/api/authors/{author_id}/posts/{post_id}/comments/{comment_fqid}`
+## Sample Request
+```
+GET "http://localhost:8000/social/api/authors/1/posts/1/comments/http%3A%2F%2Flocalhost%3A8000%2Fapi%2Fauthors%2F1%2Fcommented%2F670e4b34-f16c-4757-bcea-02e865473628%2F"
+```
+## Sample Response
+```
+{
+    "type": "comment",
+    "id": "http://localhost:8000/api/authors/1/commented/670e4b34-f16c-4757-bcea-02e865473628",
+    "author": {
+        "type": "author",
+        "id": "http://localhost:8000/social/api/authors/1",
+        "host": "http://localhost:8000/social/api/",
+        "displayName": "user1",
+        "github": "",
+        "profileImage": "/media/images/default_profile.png",
+        "page": null
+    },
+    "comment": "hiii",
+    "contentType": "text/markdown",
+    "published": "2025-03-09T01:22:01.197969-07:00",
+    "post": "http://localhost:8000/social/api/authors/1/posts/1",
+    "page": "http://localhost:8000/social/posts/1/"
+}
+```
