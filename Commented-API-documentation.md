@@ -1,6 +1,6 @@
 # Get all the comments by the author
 ## Endpoint: 
-**`GET`** `social/api/authors/commented/`
+**`GET`** `social/api/authors/{author_id}/commented/`
 ## Sample Request
 ```
 GET "http://0.0.0.0:8000/social/api/authors/1/commented/"
