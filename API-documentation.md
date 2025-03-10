@@ -29,7 +29,11 @@ This is the API documentation for the Social distribution
 
 # Commented API
 * [Get all comments by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#get-all-the-comments-by-the-author): **`GET`**`social/api/authors/{author_id}/commented/`
-* [Get a particular comment by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#get-particular-comment-by-the-author): **`GET`**`social/api/authors/{author_id}/commented`
+* [Get a particular comment by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#get-particular-comment-by-the-author): **`GET`**`social/api/authors/{author_id}/commented/{comment_uuid}`
 * [Add a comment by that author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#add-a-comment-by-that-author): **`POST`**`social/api/authors/{author_id}/commented/`
 
+# Liked API
+* [Get all likes by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Liked-API-Documentation#get-all-the-likes-by-an-author): **`GET`**`social/api/authors/{author_id}/liked/`
+* [Get a particular like by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Liked-API-Documentation#get-particular-like-by-the-author): **`GET`**`social/api/authors/{author_id}/liked/{like_uuid}`
+* [Add a like by that author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Liked-API-Documentation#add-a-like-by-that-author): **`POST`**`social/api/authors/{author_id}/liked/`
 
