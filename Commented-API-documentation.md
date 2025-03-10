@@ -134,5 +134,5 @@ curl -X POST "http://localhost:8000/social/api/authors/1/posts/1/comments/" \
 {"message":"Comment Added"}
 ```
 ### Response codes
-* `200 ok`: foreign author is added ad a follower of the author
-* `404 not found` : Follow request does not exist or failed to add follower
+* `200 ok`: comment added to that object
+* `404 not found` : author or post not found
