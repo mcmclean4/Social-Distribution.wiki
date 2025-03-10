@@ -7,7 +7,7 @@ docker compose up -d
 docker exec -it w25-project-mod-cornsilk-social-1 python manage.py test social.tests
 ```
 
-Or to run a single test file, like test_posting for example, run:
+To run a single test file, like test_following_friends for example, run:
 ```
-docker exec -it w25-project-mod-cornsilk-social-1 python manage.py test social.tests.test_posting
+docker exec -it w25-project-mod-cornsilk-social-1 python manage.py test social.tests.test_following_friends
 ```
