@@ -33,7 +33,7 @@ This is the API documentation for the Social distribution
 * [Add a comment by that author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Commented-API-documentation#add-a-comment-by-that-author): **`POST`**`social/api/authors/{author_id}/commented/`
 * [Get all the comments on a post](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Comments-API#get-all-the-comments-on-the-post):  **`GET`**`social/api/authors/{author_id}/posts/{post_id}/comments/`
 * [Add a comment to that post](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Comments-API#add-a-comment-to-the-post)  **`POST`**`social/api/authors/{author_id}/posts/{post_id}/comments/`
-* [Get a particular comment on a post with it's fqid](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Comments-API#get-the-particular-comment-on-the-post-by-the-comment-fqid): **`GET`**`social/api/authors/{author_id}/posts/{post_id}/comments/{comment_fqid}/
+* [Get a particular comment on a post with it's fqid](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Comments-API#get-the-particular-comment-on-the-post-by-the-comment-fqid): **`GET`**`social/api/authors/{author_id}/posts/{post_id}/comments/{comment_fqid}/`
 
 # Liked API
 * [Get all likes by an author](https://github.com/uofa-cmput404/w25-project-mod-cornsilk/wiki/Liked-API-Documentation#get-all-the-likes-by-an-author): **`GET`**`social/api/authors/{author_id}/liked/`
