@@ -1,6 +1,6 @@
 # Get all of the authors
 ## Endpoint: 
-**`GET`** `social/api/authors
+**`GET`** `social/api/authors`
 ## Sample Request
 ```
 GET "http://0.0.0.0:8000/social/api/authors"
